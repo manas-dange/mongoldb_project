@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Event Management Dashboard</h1>
+
+  <!-- EVENTS -->
+  <section>
+    <h2>Events</h2>
+    <form id="event-form">
+      <input type="text" id="event-title" placeholder="Title" required>
+      <input type="text" id="event-location" placeholder="Location" required>
+      <button type="submit">Add Event</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Location</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="events-list"></tbody>
+    </table>
+  </section>
+
+  <!-- USERS -->
+  <section>
+    <h2>Users</h2>
+    <form id="user-form">
+      <input type="text" id="user-name" placeholder="Name" required>
+      <input type="email" id="user-email" placeholder="Email" required>
+      <button type="submit">Add User</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="users-list"></tbody>
+    </table>
+  </section>
+
+  <!-- FEEDBACK -->
+  <section>
+    <h2>Feedback</h2>
+    <form id="feedback-form">
+      <input type="text" id="feedback-event" placeholder="Event ID" required>
+      <input type="text" id="feedback-user" placeholder="User ID" required>
+      <input type="number" id="feedback-rating" placeholder="Rating" min="1" max="5" required>
+      <input type="text" id="feedback-comment" placeholder="Comment" required>
+      <button type="submit">Add Feedback</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>Event</th>
+          <th>User</th>
+          <th>Comment</th>
+          <th>Rating</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="feedback-list"></tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
